@@ -11,7 +11,7 @@ import { useAuth } from "./AuthContext";
 
 const TaskContext = createContext();
 
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://taskflow-r5wj.onrender.com/api/tasks";
 
 export function TaskProvider({ children }) {
   const { token } = useAuth();

@@ -3,7 +3,7 @@ import { createContext, useContext, useState } from "react";
 
 const AuthContext = createContext();
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://taskflow-r5wj.onrender.com/api/auth";
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(() => {
